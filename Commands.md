@@ -1,6 +1,6 @@
 The program includes five terminal commands, summarized below. Instructions on how to use them found in the USE section.
 
-**nanometa-new** 
+### nanometa-new 
 
 Creates a new project in the user specified path, and a config file for the project. MUST BE AN ABSOLUTE PATH!
 
@@ -8,7 +8,7 @@ Creates a new project in the user specified path, and a config file for the proj
 
 &emsp;&emsp;&emsp;&emsp;*$ nanometa-new --path /home/path/to/project*
 
-**nanometa-blastdb** 
+### nanometa-blastdb 
 
 Builds the BLAST databases used for validation. Specifications on files that should be in the input folder are found in the USE section below.
 
@@ -16,19 +16,19 @@ Builds the BLAST databases used for validation. Specifications on files that sho
 
 &emsp;&emsp;&emsp;&emsp;*$ nanometa-blastdb --input_folder /home/path/to/refseqs*
 
-**nanometa-pipe** 
+### nanometa-pipe 
 
 &emsp;&emsp;Runs the backend. User needs to be in the folder containing the config file for the project.
 
 &emsp;&emsp;&emsp;&emsp;*$ nanometa-pipe*
 
-**nanometa** 
+### nanometa 
 
 &emsp;&emsp;Runs the GUI. User needs to be in the folder containing the config file for the project.
 
 &emsp;&emsp;&emsp;&emsp;*$ nanometa*
 
-**nanometa-sim** 
+### nanometa-sim 
 
 A nanpopore simulator that can be used to test the program. It mimics the Nanopore batch files output by copying fastq.gz test files into a simulated output folder on a set time interval.
 
