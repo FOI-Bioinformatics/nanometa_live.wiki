@@ -1,7 +1,3 @@
-# Nanometa Live 
-
-## INTRODUCTION
-
 Nanometa Live is a tool for performing real-time analysis of metagenomic samples sequenced with an Oxford Nanopore. The program consists of a  backend pipeline that processes the files and a frontend graphical user interface (GUI) that displays the data. The analysis can commence as soon as the Nanopore basecaller starts producing batch files, and there is no need to wait for the sequencing to finish. The GUI displays an overview of the total species composition of the sample, as well as the prescence/abundance of a set of pre-defined species (pathogens), which are determined by the user. Both the backend and the GUI updates at user-set intervals, allowing data to be displayed in real-time as it is produced by the Nanopore. 
 
 This is a prototype of the program, meaning there are some limitations in functionality and user-friendliness, but the data displayed should be fully reliable. The program was created and tested on Ubuntu 22.04.2 LTS, but should run on any Linux distro and probably on Mac as well.
